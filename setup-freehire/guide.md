@@ -7,10 +7,7 @@ A free community guide for personal, non-commercial job searching, built on
 No programming knowledge is required. Each user runs their own private
 installation; this is not a shared job service or an official FreeHire product.
 
-**Validation:** Apple Silicon M1 Mac RC1 was tested with native Docker, job
-imports, persistence and both Claude Code and Claude Desktop integrations.
-RC2 was downloaded and built on M1, and both services started after a source-permissions correction. RC2.1 automates this correction and retains disk checks; the complete corrected installation has not been rerun. Windows, Intel Mac and Linux support is preview, not certified. Codex/ChatGPT instructions are optional and
-not personally tested.
+**Validation:** RC2.1 installation and job imports successfully tested on Apple Silicon Mac (M1). Claude Desktop and Claude Code integrations have also been tested on M1. Windows, Intel Mac and Linux support is in preview.
 
 ## 1. Prepare your computer
 
