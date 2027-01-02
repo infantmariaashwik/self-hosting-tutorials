@@ -1,4 +1,4 @@
-# Your personal FreeHire — beginner-friendly setup (RC2 preview)
+# Your personal FreeHire — beginner-friendly setup (RC2.1 preview)
 
 Community source: https://github.com/infantmariaashwik/freehire-personal-community (no GitHub account needed for installation).
 
@@ -9,9 +9,7 @@ installation; this is not a shared job service or an official FreeHire product.
 
 **Validation:** Apple Silicon M1 Mac RC1 was tested with native Docker, job
 imports, persistence and both Claude Code and Claude Desktop integrations.
-RC2 corrects the macOS installer permissions issue and adds disk checks.
-RC2's new bootstrap/build is not live tested; Windows, Intel Mac and Linux
-support is preview, not certified. Codex/ChatGPT instructions are optional and
+RC2 was downloaded and built on M1, and both services started after a source-permissions correction. RC2.1 automates this correction and retains disk checks; the complete corrected installation has not been rerun. Windows, Intel Mac and Linux support is preview, not certified. Codex/ChatGPT instructions are optional and
 not personally tested.
 
 ## 1. Prepare your computer
@@ -36,14 +34,14 @@ git --version
 
 If you are stuck, copy the error with credentials removed to your AI assistant:
 
-> I'm a beginner installing FreeHire Personal RC2. Ask my OS and processor.
+> I'm a beginner installing FreeHire Personal RC2.1. Ask my OS and processor.
 > Help me install and verify Docker Compose v2 and Git one step at a time.
 > Check disk availability and Docker readiness. Never reset data or request
 > passwords, tokens or secrets.
 
 ## 2. Download the small installer ZIP
 
-From the companion guide, download freehire-personal-setup-rc2.zip.
+From the companion guide, download freehire-personal-setup-rc2.1.zip.
 Extract the entire ZIP into Downloads. You should see a folder
 freehire-personal-setup containing setup.sh, setup.ps1 and files/.
 Do not separate the scripts from the files. Review the script before running.
@@ -210,4 +208,4 @@ computer, internet, Docker licensing and optional AI providers have their own
 requirements and possible costs. Listings come from external sources and can
 be late, inaccurate, duplicated or closed.
 
-RC2 preview · 1 January 2027 · Independent guide.
+RC2.1 preview · 2 January 2027 · Independent guide.
